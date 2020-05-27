@@ -1,4 +1,4 @@
-## ### # ## **# Problem Statement: **
+**## Problem Statement:**
 
 Due to COVID 19 pandemic and its effects, people are isolated, stressed and worried. To provide a feeling of competency, autonomy and to relieve stress, we propose a game as the best time killing application. We chose snakes and ladders for our project as it is a classic and easy game to play. We will be simulating the game using C Programming language. The main idea is to reciprocate a board game into an online game application for easy access. 
   
@@ -12,7 +12,7 @@ Below are the rules of the game under which we will design an application.
 6.	If a player’s counter lands on a snake, then player must slide down the snake. 
 7.	Player whose counter reaches number 100 first is the winner. 
   
-## **# Requirements: **
+**## Requirements:**
 
  Requirements for the game are as addressed below: 
 
@@ -66,7 +66,7 @@ Below are the rules of the game under which we will design an application.
 
 This application will be released in two releases as mentioned below. 
 
-### 	Release1(V1.0): 
+**###  	Release1(V1.0): **
 
 This release will have implementation of requirements with higher priority.
 
@@ -97,7 +97,7 @@ This release will have implementation of requirements with higher priority.
 	Options for a player to start a new game or go to the main menu will be displayed after finishing the game. 
 
 
-### 	Release 2(V2.0): 
+**### 	Release 2(V2.0): **
 
 This release will have implementation of requirements with lower priority: 
 
