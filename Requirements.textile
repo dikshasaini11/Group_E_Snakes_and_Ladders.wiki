@@ -2,12 +2,10 @@
 
 1.	**Starting Page:** The game opens to a starting page which includes animations and the title of the game. 
 
-2.	**Game Options/Main Menu:** This page has control of all the functions in the game. Input from user would be used 
-to move further. The user will be provided with below options: 
+2.	**Game Options/Main Menu:** This page has control of all the functions in the game. Input from user would be used to move further. The user will be provided with below options: 
 	**Start Game:** Option to start a new game 
          Game mode: The user will be asked for number of players playing the game 
-	**Load Game:** Start or play initially saved game. (The games for players can be saved using password protection 
-          to avoid unauthorized users entering the game).  
+	**Load Game:** Start or play initially saved game(The games for players can be saved using password protection to avoid unauthorized users entering the game).  
 	**Resume Game:** Continue playing from where the game was left. 
 	**Exit:** Exit the game application program 
  
