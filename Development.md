@@ -1,4 +1,4 @@
-* * _** Developer guide**_:
+#  **Developer guide**
 *  File and Folder Structure Organization 
 * 1.	bin: This folder has executable and data file for the Payroll system one input file: 
 * a)	
@@ -38,7 +38,7 @@
 * a)	test.c
 * b)	test.txt
 
-## usermanual:
+# **usermanual:**
                                           Installing Cygwin, GCC
 Windows – Installation
 1) Visit http://www.cygwin.com/.
@@ -91,7 +91,8 @@ If you type bin/./test, you will see test case result in file test result in fol
 * If user opt for 2. Resume Game, the following screen will appear.
 * If user opt for 3. Load Game, the following screen will appear.
 * If user opt for 4. New Game, the following screen will appear.
-**All the detailed information of developderguide and usermanual is available in DOC folder.**
+
+ **All the detailed information of developderguide and usermanual is available in DOC folder.**
 
 
 
