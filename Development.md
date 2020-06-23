@@ -41,34 +41,9 @@
 # **usermanual:**
                                           Installing Cygwin, GCC
 Windows – Installation
-1) Visit http://www.cygwin.com/.
-2) Look for the section "Installing Cygwin" and select the appropriate version (32 bit or 64 bit) for your PC. 
-3) Download the setup file chosen. Based on the OS version we will get a file named setup-x86_64.exe (64-bit installation) or setup-x86.exe (32-bit installation).
-4) Execute setup-x86_64.exe (64-bit installation) or setup-x86.exe (32-bit installation) and click on “Next >”. We will see the welcome screen.
-5) Select option to setup from internet and click next.
-6) Choose path to download.
-7) Select the option “Use System Proxy Setting” and click on Next.
-8) Choose download site.
-9) Cygwin will start the installation process.The window will appear.
-10) When we get this window, if we click on“All”,we will see all the existing packages. Donotchooseanything;simplyclickNext leaving everythingas default.This will install the default tools and libraries.
-11) Click on “Next>”
-12) The progress window below will appear.
-13) Once the installation finishes, select the option “Create icon on Desktop” to easily access the Cygwin terminal. Click on“Finish”
-14) Once the installation finishes, if we open the cygwin64 folder, it should have some content.
-15) Openthewindowsterminal(CommandPrompt;type“cmd”onyourWindowssearch).Type cdc:\cygwin64
-For the 64-bit installation, type: Setup-x86_64.exe-q-Pchere-Pwget-Pgcc-g++-Pmake-Pdiffutils-Plibmpfr-devel-Plibgmp-devel-Plibmpc-devel-Pgit(For32-bitinstallation,replacebysetup-x86.exe)
-It will install all the necessary libraries and the last version of gcc/g++ compiler.
-16) A Progress window will popup while all the required packages along with their dependencies are downloaded and installed.
-The installation process will take several minutes.Once the installation process finishes, the window will disappear automatically, and we can close the Command Prompt.
-17) Cygwin on your desktop, in administrator mode (right-click) on the desktop icon and select the action“Run as administrator”; we can also use c:\cygwin64 and run the script “cygwin.bat” in Administrator mode).
-The skeleton files will be created.
-18) Type the following command on the terminal and press “Enter” (in this case, we show an example for user “User” running Cygwin on theDesktop):
-wget rawgit.com/transcode-open/apt-cyg/master/apt-cyg
-19) press “Enter” install apt-cyg/bin"apt-cyg" is a command in Cygwin like the"sudoapt-get" command in Linux. It is used to install packages, update them, list them, etc.
-20) press “Enter” chere-i-tmintty-sbash This will allow us to open a Cygwin bash terminal from any folder in your Windows File Explorer or other applications.
-21) press “Enter”. apt-cyg installlibboost-devel
-This installs the Boost Library. A progress message will show the installation.
-22). Go to C:\cygwin64\lib\gcc\x86_64-pc-cygwin\9.3.0\include to check various libraries or include any library you want for your project in this folder.
+Visit http://www.cygwin.com/.Look for the section "Installing Cygwin" by selecting the appropriate version for your PC. Download the setup file chosen. Based on the OS version we will get a file named setup-x86_64.exe (64-bit installation) or setup-x86.exe (32-bit installation). Execute setup-x86_64.exe (64-bit installation) or setup-x86.exe (32-bit installation) and click on “Next >”. We will see the welcome screen. Select option to setup from internet and click next. Choose path to download. Select the option “Use System Proxy Setting” and click on Next. Choose download site. Cygwin will start the installation process.The window will appear. When we get this window, Donotchooseanything;simplyclickNext leaving everythingas default.This will install the default tools and libraries.Click on “Next>”. The progress window below will appear. Once the installation finishes, select the option “Create icon on Desktop” to easily access the Cygwin terminal. Click on“Finish”.Once the installation finishes, if we open the cygwin64 folder, it should have some content. Openthewindowsterminal(CommandPrompt;type“cmd”onyourWindowssearch).Type cdc:\cygwin64 (For the 64-bit installation), type: Setup-x86_64.exe-q-Pchere-Pwget-Pgcc-g++-Pmake-Pdiffutils-Plibmpfr-devel-Plibgmp-devel-Plibmpc-devel-Pgit(For32-bitinstallation,replacebysetup-x86.exe)It will install all the necessary libraries and the last version of gcc/g++ compiler.Once the installation process finishes, the window will disappear automatically, and we can close the Command Prompt.Cygwin on your desktop, in administrator mode (right-click) on the desktop icon and select the action“Run as administrator”; we can also use c:\cygwin64 and run the script “cygwin.bat” in Administrator mode).
+The skeleton files will be created.Type the following command on the terminal and press “Enter” (in this case, we show an example for user “User” running Cygwin on theDesktop):
+wget rawgit.com/transcode-open/apt-cyg/master/apt-cyg. press “Enter” install apt-cyg/bin"apt-cyg" is a command in Cygwin like the"sudoapt-get" command in Linux. It is used to install packages, update them, list them, etc. press “Enter” chere-i-tmintty-sbash This will allow us to open a Cygwin bash terminal from any folder in your Windows File Explorer or other applications. press “Enter”. apt-cyg installlibboost-develThis installs the Boost Library. Go to C:\cygwin64\lib\gcc\x86_64-pc-cygwin\9.3.0\include to check various libraries or include any library you want for your project in this folder.
 
 **Downloading Game**
 1) Install Git (User can use Git bash or any other software of choice to clone the project).
