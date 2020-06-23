@@ -10,5 +10,6 @@
 * [Development](https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders/wiki/Development)
   1. Developer guide
   2. User manual
+* [Testing](https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders/wiki/Testing)
 * [Maintainance](https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders/wiki/Maintainance)
 
