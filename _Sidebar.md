@@ -8,5 +8,7 @@
 * [Requirements](https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders/wiki/Requirements)
 * [Design](https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders/wiki/Design)
 * [Development](https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders/wiki/Development)
+  1. Developer guide
+  2. User manual
 * [Maintainance](https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders/wiki/Maintainance)
 
