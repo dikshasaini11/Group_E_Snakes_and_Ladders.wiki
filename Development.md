@@ -13,24 +13,24 @@ File and Folder Structure Organization:
 
 **3.external_files:** This folder contains dat files used in the project to save data to the file and read data from the 
    file.
-  a) snakeladders.dat
-  b) players.dat
+1. snakeladders.dat
+2. players.dat
 
 **4.obj:** This folder has all the object files generated using make file. 
-  a) snakeladders.o
+1. snakeladders.o
 
 **5.include:** It contains all the header files included in the project.
-  a) snakeladders.h
+1. snakeladders.h
 
 **6.lib:** This folder contains library files used in the project.
    In our project, we are not using any library file.
 
 **7.src:** It has following .c file:
-  a) snakesladders.c
+1. snakesladders.c
 
 **8.test:** It has file used to test the project along with the file generated after testing:
-  a)	test.c
-  b)	test.txt
+1. test.c
+2. test.txt
 
 
 # **User Manual:**
