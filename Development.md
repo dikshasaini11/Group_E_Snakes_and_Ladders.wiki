@@ -32,6 +32,8 @@ File and Folder Structure Organization:
 1. test.c
 2. test.txt
 
+For detailed information about 'Developer Guide' please refer [Developer Guide](https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders/blob/Main_Development/doc/User_Manual.docx)
+
 
 # **User Manual:**
 
@@ -48,7 +50,7 @@ OR
 Go to the link https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders  and clickon Clone or Download and download the zip folder of the software.
 4) For detailed description of how to use this game project please refer to "user manual" available in DOC folder.
 
- **All the detailed information of "developer guide" and "user manual" is available in DOC folder.**
+For detailed information about 'User Manual' please refer [User Manual](https://github.com/dikshasaini11/Group_E_Snakes_and_Ladders/blob/Main_Development/doc/User_Manual.docx)
 
 
 
